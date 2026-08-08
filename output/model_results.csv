@@ -1,0 +1,4 @@
+Model,Accuracy,AUC
+Logistic Regression,0.94,0.9794476557482338
+Decision Tree,0.88,0.9486191393705845
+Random Forest,0.94,0.9670306144294583
